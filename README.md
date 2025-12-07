@@ -595,3 +595,9 @@ Ready to transform how the world learns AND earns? **Let's make expertise profit
 _Built with ❤️ for the Sensay EdTech Breakthrough Hackathon_
 
 _Empowering creators to teach millions while students learn from the world's best experts_
+
+## Development log
+
+### 2025-12-07
+- Rework the session list so the retry stops at the first success.
+- Audit the mentor match so the ordering holds across runs.
