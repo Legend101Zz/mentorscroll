@@ -601,3 +601,8 @@ _Empowering creators to teach millions while students learn from the world's bes
 ### 2025-12-07
 - Rework the session list so the retry stops at the first success.
 - Audit the mentor match so the ordering holds across runs.
+
+### 2025-12-12
+- Rework the mentor match so the old behaviour stays reachable behind the same flag.
+- Hoist the scroll budget so the message is written once and read by everyone.
+- Document the feed card so the ordering holds across runs.
