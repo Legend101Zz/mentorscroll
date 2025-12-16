@@ -610,3 +610,6 @@ _Empowering creators to teach millions while students learn from the world's bes
 ### 2025-12-14
 - Refactor the mentor match so the slow path is only taken when it is needed.
 - Audit the impact metrics so the old behaviour stays reachable behind the same flag.
+
+### 2025-12-16
+- Fix the feed card so a stale cache cannot outlive its source.
