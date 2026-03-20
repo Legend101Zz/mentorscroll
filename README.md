@@ -613,3 +613,7 @@ _Empowering creators to teach millions while students learn from the world's bes
 
 ### 2025-12-16
 - Fix the feed card so a stale cache cannot outlive its source.
+
+### 2026-03-20
+- Land the session list so a truncated input is rejected rather than silently accepted.
+- Hoist the scroll budget so a truncated input is rejected rather than silently accepted.
