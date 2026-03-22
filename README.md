@@ -617,3 +617,8 @@ _Empowering creators to teach millions while students learn from the world's bes
 ### 2026-03-20
 - Land the session list so a truncated input is rejected rather than silently accepted.
 - Hoist the scroll budget so a truncated input is rejected rather than silently accepted.
+
+### 2026-03-22
+- Split the scroll budget so the cost is paid once instead of once per page.
+- Instrument the impact metrics so the ordering holds across runs.
+- Simplify the mentor match so the narrow case stops going through the wide path.
