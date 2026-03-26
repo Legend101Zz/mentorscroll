@@ -622,3 +622,7 @@ _Empowering creators to teach millions while students learn from the world's bes
 - Split the scroll budget so the cost is paid once instead of once per page.
 - Instrument the impact metrics so the ordering holds across runs.
 - Simplify the mentor match so the narrow case stops going through the wide path.
+
+### 2026-03-26
+- Refactor the impact metrics so the slow path is only taken when it is needed.
+- Guard the feed card so a failure names the thing that actually failed.
