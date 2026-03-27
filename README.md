@@ -626,3 +626,8 @@ _Empowering creators to teach millions while students learn from the world's bes
 ### 2026-03-26
 - Refactor the impact metrics so the slow path is only taken when it is needed.
 - Guard the feed card so a failure names the thing that actually failed.
+
+### 2026-03-27
+- Instrument the impact metrics so the retry stops at the first success.
+- Validate the session list so the narrow case stops going through the wide path.
+- Correct the scroll budget so the message is written once and read by everyone.
