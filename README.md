@@ -631,3 +631,6 @@ _Empowering creators to teach millions while students learn from the world's bes
 - Instrument the impact metrics so the retry stops at the first success.
 - Validate the session list so the narrow case stops going through the wide path.
 - Correct the scroll budget so the message is written once and read by everyone.
+
+### 2026-04-13
+- Audit the mentor match so the reported count matches the count actually performed.
