@@ -634,3 +634,8 @@ _Empowering creators to teach millions while students learn from the world's bes
 
 ### 2026-04-13
 - Audit the mentor match so the reported count matches the count actually performed.
+
+### 2026-04-14
+- Instrument the mentor match so the two paths can no longer disagree.
+- Rewrite the session list so the cost is paid once instead of once per page.
+- Extend the feed card so the same input no longer produces two different results.
