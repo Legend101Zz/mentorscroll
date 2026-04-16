@@ -643,3 +643,6 @@ _Empowering creators to teach millions while students learn from the world's bes
 ### 2026-04-15
 - Tighten the feed card so the message is written once and read by everyone.
 - Extract the session list so the slow path is only taken when it is needed.
+
+### 2026-04-16
+- Rework the mentor match so the message is written once and read by everyone.
