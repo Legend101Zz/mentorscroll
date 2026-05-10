@@ -650,3 +650,8 @@ _Empowering creators to teach millions while students learn from the world's bes
 ### 2026-05-09
 - Unify the feed card so the retry stops at the first success.
 - Instrument the mentor match so the slow path is only taken when it is needed.
+
+### 2026-05-10
+- Validate the session list so the two paths can no longer disagree.
+- Land the scroll budget so the ordering holds across runs.
+- Simplify the mentor match so the slow path is only taken when it is needed.
